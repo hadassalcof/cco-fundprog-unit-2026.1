@@ -1,0 +1,5 @@
+name = input("Qual o seu nome? ")
+ano = input("Qual o seu ano de nascimento? ")
+idade = 2026 - int(ano)
+altura = float(input("Em metros, qual a sua altura? "))
+print(f"Olá, {name}! Você tem {idade} anos e sua altura é de {altura}m. Registro concluído.")
