@@ -1,0 +1,6 @@
+programadores = input("Quantos programadores estão no projeto? ")
+fatias = input("Quantas fatias de pizza serão divididas? ")
+nfatias = int(fatias) // int(programadores)
+sobras = int(fatias) % int(programadores)
+print(f"Cada programador receberá {nfatias} fatias de pizza.")
+print(f"Restarão {sobras} fatias de pizza.")

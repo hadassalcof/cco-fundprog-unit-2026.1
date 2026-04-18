@@ -1,0 +1,6 @@
+tamanho = float(input("Digite o tamanho do arquivo em MB: "))
+velocidade = float(input("Digite a velocidade de download em Mbps: "))
+tempo = tamanho / (velocidade / 8)
+minutos = int(tempo // 60)
+segundos = int(tempo % 60)
+print(f"O tempo estimado para o download é de {minutos} minutos e {segundos} segundos.")
