@@ -1,4 +1,4 @@
 senha = input("Digite a senha: ")
-while senha != "1234":
+while senha != "acesso":
     senha = input("Digite a senha: ")
 print("Acesso permitido.")
